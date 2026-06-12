@@ -25,6 +25,14 @@ I am an electrical engineer by training and a daily practitioner of agentic AI d
 
 ---
 
+## Note on code and confidentiality
+
+The systems described here run live commercial operations, so their raw source code is kept private to protect client confidentiality and sensitive business operations. Where it is useful, I am glad to share architectural overviews of these systems for demonstration purposes.
+
+Ayni Studios is the exception. Given the particular sensitivity of its operations, I do not share source code or architectural diagrams for it publicly. I am happy to provide live demonstrations of any of this work, including Ayni Studios, during interviews.
+
+---
+
 ## Experience
 
 ### Ayni Studios | Co-Founder and Managing Director
